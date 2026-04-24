@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1777049581226",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "company": "Test Corp",
+    "phone": "1234567890",
+    "message": "Hello, I am interested in corporate training.",
+    "createdAt": "2026-04-24T16:53:01.228Z"
+  }
+]
